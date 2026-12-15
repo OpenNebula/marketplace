@@ -1,7 +1,7 @@
 ---
 id: 'cc96d537-f6c7-499f-83f1-15ac4058750e'
 name: Service Virtual Router
-version: 7.4.2-0-20261108
+version: 7.4.2-0-20261215
 publisher: OpenNebula Systems
 description: |-
   Appliance providing several Virtual Network Functions (routing, NAT, DNS,
@@ -14,9 +14,9 @@ tags:
 - service
 - alpine
 format: qcow2
-creation_time: 1794128091
+creation_time: 1797325392
 os-id: Alpine Linux
-os-release: '3.21.10'
+os-release: '3.24.4'
 os-arch: x86_64
 hypervisor: ALL
 opennebula_version: 6.0, 6.2, 6.4, 6.6, 6.8, 6.10, 7.0, 7.2, 7.4
@@ -82,11 +82,11 @@ logo: router.png
 images:
 - name: service_vnf
   url: >-
-    https://d24fmfybwxpuhu.cloudfront.net/service_VRouter-7.4.2-0-20261108.qcow2
+    https://d24fmfybwxpuhu.cloudfront.net/service_VRouter-7.4.2-0-20261215.qcow2
   type: OS
   dev_prefix: vd
   driver: qcow2
   size: 2147483648
   checksum:
-    md5: 1eba2003faab4624c7c39f9f78b54762
-    sha256: 9ea9290623b0cedbf2510b02203370df089a0885b0e71f8b6fcdb5fa9e8d99dc
+    md5: 0b982e8a6b59928f05313ccc1e0e82cd
+    sha256: 75120475a7129ed6e21528947662a7a2a99ca86131d88b130577e6518bd18347
