@@ -5,12 +5,12 @@ version: 7.4.0-1-20260807
 publisher: OpenNebula Systems
 description: |-
   Slurm cluster orchestrated by
-  [OneFlow](https://docs.opennebula.io/7.4/product/virtual_machines_operation/multi-vm_workflows/appflow_elasticity/).
+  [OneFlow](https://docs.opennebula.io/stable/product/virtual_machines_operation/multi-vm_workflows/appflow_elasticity/).
 
   Requires
-  [OneFlow](https://docs.opennebula.io/7.4/product/virtual_machines_operation/multi-vm_workflows/appflow_use_cli/)
+  [OneFlow](https://docs.opennebula.io/stable/product/virtual_machines_operation/multi-vm_workflows/appflow_use_cli/)
   and
-  [OneGate](https://docs.opennebula.io/7.4/product/virtual_machines_operation/multi-vm_workflows/onegate_usage/)
+  [OneGate](https://docs.opennebula.io/stable/product/virtual_machines_operation/multi-vm_workflows/onegate_usage/)
   OpenNebula components.
 
   See the dedicated [documentation](https://github.com/OpenNebula/one-apps/wiki/slurm_intro).
